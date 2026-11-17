@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#2A7E58">
+  <meta name="description" content="Access credit smoothly. Build stronger savings. Enjoy banking without friction with FairMoney.">
+  <title>FairMoney - Smarter Banking Starts Here</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#" aria-label="FairMoney homepage">
+        <img src="assets/images/favicon.png" alt="" class="brand-mark">
+        <span>FairMoney</span>
+      </a>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <a class="active" href="#personal" aria-label="Personal">
+          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M5.5 20c.6-4.2 3-6.3 6.5-6.3S17.9 15.8 18.5 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          <span>Personal</span>
+        </a>
+        <a href="#business" aria-label="Business">
+          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9 6V4h6v2M3.5 11.5h17M10 10h4v3h-4z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+          <span>Business</span>
+          <span class="chev" aria-hidden="true"></span>
+        </a>
+      </nav>
+      <div class="nav-actions">
+        <a class="country" href="#"><span class="nigeria"></span>NGN <span class="chev"></span></a>
+        <a class="nav-download" href="#download">Download the app</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="personal">
+      <div class="container hero-inner">
+        <h1>Smarter Banking Starts Here</h1>
+        <p>Access credit smoothly. Build stronger savings. Enjoy banking without friction.</p>
+        <div class="hero-actions">
+          <a class="button button-green" href="#download">Download the app</a>
+          <a class="button button-white" href="#steps">Start without downloading</a>
+        </div>
+        <img class="hero-image" src="assets/images/hero-man.jpg" alt="A man holding a smartphone">
+        <div class="store-row hero-store" id="download">
+          <a href="https://play.google.com/store/apps/details?gl=ng&hl=en&id=ng.com.fairmoney.fairmoney" target="_blank" rel="noopener"><img src="assets/images/google-play.png" alt="Get it on Google Play"></a>
+          <a href="https://apps.apple.com/gb/app/fairmoney-loan-app-in-nigeria/id6456485223" target="_blank" rel="noopener"><img src="assets/images/app-store.png" alt="Download on the App Store"></a>
+          <div class="qr-wrap">
+            <div class="qr" aria-label="QR code"></div>
+            <span>Scan the QR code to<br>download the FairMoney app</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust">
+      <div class="container trust-grid">
+        <article><div class="trust-symbol people-symbol"></div><h3>20 Million</h3><p>User's Worldwide have achieved<br>financial stability using FairMoney.</p></article>
+        <article><div class="trust-symbol star-symbol"></div><h3>4.6</h3><p>Rated 4.6 on App Store and Play Store.</p></article>
+        <article><div class="trust-symbol ft-symbol">FT</div><h3>Financial Times</h3><p>20 Fastest Growing Companies in<br>Africa (2024)</p></article>
+        <article><div class="trust-symbol cbn-symbol">CBN</div><h3>Licensed by CBN</h3><p>FairMoney is fully licensed and regulated<br>by the Central Bank of Nigeria</p></article>
+        <article><div class="trust-symbol ndic-symbol">NDIC</div><h3>NDIC</h3><p>Deposits are insured by the Nigeria<br>Deposit Insurance Corporation (NDIC)</p></article>
+      </div>
+    </section>
+
+    <section class="products" id="business">
+      <div class="container">
+        <h2><span>Banking that supports </span><em>you</em></h2>
+        <p class="section-subtitle">Designed to fit into your everyday life</p>
+        <div class="product-viewport" id="productViewport">
+          <div class="product-track" id="productTrack">
+            <article class="product-card"><img src="assets/images/card-savings.png" alt="Easy Savings"><div class="product-shade"></div><div class="product-copy"><h3>Easy Savings</h3><p>Grow your money with high-interest savings designed around your goals.</p></div></article>
+            <article class="product-card"><img src="assets/images/card-flexicredit.png" alt="Flexible Credit"><div class="product-shade"></div><div class="product-copy"><h3>Flexible Credit</h3><p>Access a flexible credit line and pay interest only on what you use.</p></div></article>
+            <article class="product-card"><img src="assets/images/card-cards.png" alt="Cards"><div class="product-shade"></div><div class="product-copy"><h3>Cards</h3><p>Pay online, in store, or withdraw cash anywhere with your FairMoney card.</p></div></article>
+            <article class="product-card"><img src="assets/images/card-bills.png" alt="Bill Payments"><div class="product-shade"></div><div class="product-copy"><h3>Bill Payments</h3><p>Pay bills in seconds and earn cashback on every transaction.</p></div></article>
+          </div>
+        </div>
+        <div class="carousel-controls"><button class="carousel-btn prev" id="productPrev" type="button" aria-label="Previous product"><span></span></button><button class="carousel-btn next" id="productNext" type="button" aria-label="Next product"><span></span></button></div>
+      </div>
+    </section>
+
+    <section class="steps" id="steps">
+      <div class="container">
+        <h2>Open a FairMoney account in 3 easy steps</h2>
+        <div class="store-row steps-store">
+          <a href="https://play.google.com/store/apps/details?gl=ng&hl=en&id=ng.com.fairmoney.fairmoney" target="_blank" rel="noopener"><img src="assets/images/google-play.png" alt="Get it on Google Play"></a>
+          <a href="https://apps.apple.com/gb/app/fairmoney-loan-app-in-nigeria/id6456485223" target="_blank" rel="noopener"><img src="assets/images/app-store.png" alt="Download on the App Store"></a>
+        </div>
+        <div class="steps-layout">
+          <div class="step-list">
+            <article><div class="step-icon download-icon"></div><div><b>STEP 1</b><h3>Download the FairMoney App</h3><p>Get started by downloading FairMoney from the App Store or Google Play.</p></div></article>
+            <article><div class="step-icon verify-icon"></div><div><b>STEP 2</b><h3>Complete your verification</h3><p>Verify your details in minutes and set up your account securely.</p></div></article>
+            <article><div class="step-icon bank-icon"></div><div><b>STEP 3</b><h3>Start banking</h3><p>Send money, pay bills, save, and access credit instantly.</p></div></article>
+          </div>
+          <img class="phone-mockup" src="assets/images/phone-mockup.png" alt="FairMoney app dashboard">
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials">
+      <div class="container">
+        <h2>Join 10M+ Nigerians who trust us</h2>
+        <div class="testimonial-viewport" id="testimonialViewport">
+          <div class="testimonial-track" id="testimonialTrack">
+            <article class="testimonial-card"><div class="person"><img src="assets/images/testimonial-female.jpg" alt=""><div><strong>Grace <i></i></strong><span>@grace_nwankwo</span></div></div><p>FairTarget helped me save for my daughter's school fees. The interest rate @FairMoney offers is simply amazing!</p></article>
+            <article class="testimonial-card"><div class="person"><img src="assets/images/testimonial-2.jpg" alt=""><div><strong>Sarah <i></i></strong><span>@Sarah</span></div></div><p>The peace of mind I get from the security features of @FairMoney is priceless. I can manage my finances with confidence.</p></article>
+            <article class="testimonial-card"><div class="person"><img src="assets/images/testimonial-female.jpg" alt=""><div><strong>daniel <i></i></strong><span>@danosonuga</span></div></div><p>@FairMoney made my life a whole lot better. I am able to easily budget, save for future expenses and also invest.</p></article>
+            <article class="testimonial-card"><div class="person"><img src="assets/images/testimonial-amaka.jpg" alt=""><div><strong>Amaka <i></i></strong><span>@Amaka_ng</span></div></div><p>Customer support is always available and responsive. They helped me resolve my issue within minutes.</p></article>
+          </div>
+        </div>
+        <div class="carousel-controls testimonial-controls"><button class="carousel-btn prev" id="testimonialPrev" type="button" aria-label="Previous testimonial"><span></span></button><button class="carousel-btn next" id="testimonialNext" type="button" aria-label="Next testimonial"><span></span></button></div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container cta-inner">
+        <div class="cta-wave"></div>
+        <h2>Take control of your money today</h2>
+        <p>Borrow, save, and manage your finances with one secure banking app.<br>Download the FairMoney app on Play Store or App Store</p>
+        <div class="store-row cta-store">
+          <a href="https://play.google.com/store/apps/details?gl=ng&hl=en&id=ng.com.fairmoney.fairmoney" target="_blank" rel="noopener"><img src="assets/images/google-play.png" alt="Get it on Google Play"></a>
+          <a href="https://apps.apple.com/gb/app/fairmoney-loan-app-in-nigeria/id6456485223" target="_blank" rel="noopener"><img src="assets/images/app-store.png" alt="Download on the App Store"></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a class="footer-brand" href="#"><img src="assets/images/favicon.png" alt=""><span>FairMoney</span></a>
+          <p>20 Reddie Oduneye Close,<br>Adeniyi Jones, Ikeja, Lagos</p>
+          <div class="licenses"><span>licensed by CBN</span><b>NDIC</b></div>
+          <div class="socials">
+            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5V19M5 5.2v.1M10 19v-6.3c0-2.4 1.5-3.7 3.5-3.7 2.1 0 3.5 1.4 3.5 4V19M10 9v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 20v-7h2.5l.5-3H14V8.2c0-1 .3-1.7 1.8-1.7H17V3.8c-.3-.1-1.3-.2-2.4-.2-2.4 0-4 1.5-4 4.2V10H8v3h2.6v7H14z" fill="currentColor"/></svg></a>
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="7" r="1" fill="currentColor"/></svg></a>
+          </div>
+          <div class="store-row footer-store"><a href="#"><img src="assets/images/google-play.png" alt="Google Play"></a><a href="#"><img src="assets/images/app-store.png" alt="App Store"></a></div>
+        </div>
+        <div class="footer-col"><h3>Link</h3><a href="#">Home</a><a href="#">FairMoney Business</a><a href="#">Asset Finance</a><a href="#">Our Company</a><a href="#">Contact Us</a><a href="#">FAQs</a></div>
+        <div class="footer-col"><h3>Products</h3><a href="#">Banking</a><a href="#">Personal Loan</a><a href="#">Business Loan</a><a href="#">Savings</a><a href="#">FlexiCredit</a></div>
+        <div class="footer-col"><h3>Legal &amp; Compliance</h3><a href="#">Terms and Conditions</a><a href="#">Privacy Policy</a><a href="#">Cookie Policy</a><a href="#">Whistleblower Policy</a><a href="#">FlexiCredit Terms and Conditions</a></div>
+      </div>
+      <div class="copyright">All rights reserved. © 2026 FairMoney</div>
+    </div>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
