@@ -17,3 +17,9 @@ Open `index.html` directly in a browser or serve the folder with any static serv
 - `assets/images/` - website images
 
 No framework or build tool is required.
+
+## GitHub Pages
+
+The static site deploys from the `main` branch through `.github/workflows/deploy-pages.yml`.
+For the first deployment, set **Settings → Pages → Build and deployment → Source** to **GitHub Actions**.
+After that, pushing a commit to `main` publishes the HTML pages and their assets; internal page links use local filenames and work under the `/fairmonie-clone/` project path.
