@@ -1,16 +1,19 @@
-# FairMoney Homepage Recreation
+# FairMoney Page Recreation
 
-Run locally:
+Open `index.html` directly in a browser or serve the folder with any static server. Several product and help links intentionally go to the corresponding official FairMoney pages.
 
-```powershell
-cd C:\Users\HP\OLA_FAIRMONIE_PROJECT
-python -m http.server 4173
-```
+## Structure
 
-Open `http://127.0.0.1:4173/`.
+- `index.html` - landing page
+- `business.html` - FairMoney Business
+- `banking.html` - personal banking
+- `savings.html` - savings products
+- `asset-finance.html` - asset finance
+- `download.html` - app download page
+- `css/style.css` - all website styling
+- `js/mobile-menu.js` - mobile navigation
+- `js/asset-finance.js` - Asset Finance calculator, enquiry validation/demo feedback, and FAQ behavior
+- `js/savings-calculator.js` - savings product selection and return estimates
+- `assets/images/` - website images
 
-Assets, styles, and scripts are separated as follows:
-- `index.html`
-- `css/style.css`
-- `js/script.js`
-- `assets/images/`
+No framework or build tool is required.

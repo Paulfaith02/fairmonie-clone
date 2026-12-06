@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#285DDF">
+  <meta name="description" content="Explore FairSave, FairTarget, and FairLock savings options with FairMoney.">
+  <title>Savings Products | FairMoney</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=6">
+</head>
+<body class="savings-site">
+  <header class="site-header savings-header">
+    <div class="container nav-wrap">
+      <a class="brand savings-brand" href="index.html" aria-label="FairMoney homepage">
+        <img src="assets/images/business/fairmoney-logo-DR-jkARz.png" alt="" class="brand-mark">
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <details class="personal-menu">
+          <summary class="personal-toggle">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M5.5 20c.6-4.2 3-6.3 6.5-6.3S17.9 15.8 18.5 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            <span>Personal</span><span class="personal-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="personal-dropdown savings-personal-dropdown" aria-label="Personal services">
+            <input class="personal-state" type="radio" name="personal-products" id="personal-lending">
+            <input class="personal-state" type="radio" name="personal-products" id="personal-savings">
+            <input class="personal-state" type="radio" name="personal-products" id="personal-help">
+            <div class="personal-options">
+              <a class="personal-option" href="banking.html"><span class="dropdown-icon banking-icon" aria-hidden="true">B</span><span>Banking</span></a>
+              <label class="personal-option" for="personal-lending"><span class="dropdown-icon lending-icon" aria-hidden="true">L</span><span>Lending</span><span class="dropdown-arrow" aria-hidden="true"></span></label>
+              <label class="personal-option" for="personal-savings"><span class="dropdown-icon savings-icon" aria-hidden="true">S</span><span>Savings</span><span class="dropdown-arrow" aria-hidden="true"></span></label>
+              <a class="personal-option" href="#"><span class="dropdown-icon about-icon" aria-hidden="true">G</span><span>Blog and guides</span></a>
+              <a class="personal-option" href="#"><span class="dropdown-icon about-icon" aria-hidden="true">A</span><span>About Us</span></a>
+              <label class="personal-option" for="personal-help"><span class="dropdown-icon support-icon" aria-hidden="true">?</span><span>Help and Support</span><span class="dropdown-arrow" aria-hidden="true"></span></label>
+            </div>
+            <div class="personal-detail">
+              <section class="personal-panel" data-personal-panel="lending"><h2>Lending</h2><a href="#">Lending Overview</a><a href="#">FlexiCredit</a><a href="#">Consumer Loans</a></section>
+              <section class="personal-panel" data-personal-panel="savings"><h2>Savings</h2><a href="savings.html" aria-current="page">Savings Overview</a><a href="#">FairLock</a><a href="#">FairSave</a><a href="#">FairTarget</a></section>
+              <section class="personal-panel" data-personal-panel="help"><h2>Help and<br>Support</h2><a href="#">Contact Us</a><a href="#">FAQs</a><a href="#">Privacy Policy</a><a href="#">Terms and Conditions</a><a href="#">FlexiCredit Terms and Conditions</a><a href="#">Whistleblower Policy</a></section>
+            </div>
+          </div>
+        </details>
+        <details class="business-menu">
+          <summary class="business-toggle"><span>Business</span><span class="chev" aria-hidden="true"></span></summary>
+          <div class="business-dropdown" aria-label="Business services">
+            <a href="business.html"><span class="business-dropdown-icon" aria-hidden="true">B</span><span>FairMoney Business</span></a>
+            <a href="#"><span class="business-dropdown-icon" aria-hidden="true">P</span><span>Payments &amp; POS</span></a>
+            <a href="#"><span class="business-dropdown-icon" aria-hidden="true">S</span><span>Business Savings</span></a>
+            <a href="#"><span class="business-dropdown-icon" aria-hidden="true">L</span><span>Business Loans</span></a>
+            <a href="#"><span class="business-dropdown-icon" aria-hidden="true">A</span><span>Business Banking</span></a>
+            <a href="#"><span class="business-dropdown-icon" aria-hidden="true">A</span><span>About Us</span></a>
+          </div>
+        </details>
+      </nav>
+      <div class="nav-actions">
+        <div class="country-picker">
+          <div class="country" aria-label="Nigeria currency">
+            <span class="country-flag country-flag-ng" aria-hidden="true"></span><span>NGN</span><span class="chev" aria-hidden="true"></span>
+          </div>
+        </div>
+        <a class="nav-download savings-nav-download" href="download.html">Download the app</a>
+      </div>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenuPanel"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <button class="mobile-menu-backdrop" id="mobileMenuBackdrop" type="button" aria-label="Close navigation menu" aria-hidden="true" tabindex="-1"></button>
+  <aside class="mobile-menu-panel" id="mobileMenuPanel" role="dialog" aria-modal="true" aria-labelledby="mobileMenuTitle" aria-hidden="true" inert>
+    <div class="mobile-menu-header">
+      <span id="mobileMenuTitle">FairMoney</span>
+      <button class="mobile-menu-close" id="mobileMenuClose" type="button" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="mobile-menu-content">
+      <details class="mobile-menu-group" open>
+        <summary>Personal</summary>
+        <a class="mobile-menu-link" href="banking.html">Banking</a>
+        <a class="mobile-menu-link" href="#">Personal Loans</a>
+        <a class="mobile-menu-link" href="savings.html" aria-current="page">Savings</a>
+        <a class="mobile-menu-link" href="#">FairLock</a>
+        <a class="mobile-menu-link" href="#">FairSave</a>
+        <a class="mobile-menu-link" href="#">FairTarget</a>
+      </details>
+      <details class="mobile-menu-group">
+        <summary>Business</summary>
+        <a class="mobile-menu-link" href="business.html">FairMoney Business</a>
+        <a class="mobile-menu-link" href="#">Payments &amp; POS</a>
+        <a class="mobile-menu-link" href="#">Business Loans</a>
+        <a class="mobile-menu-link" href="#">Business Savings</a>
+      </details>
+      <a class="mobile-menu-link" href="download.html">Download the app</a>
+    </div>
+  </aside>
+
+  <main class="approved-page savings-page">
+    <section class="savings-hero" id="top">
+      <div class="savings-content savings-hero-grid">
+        <div class="savings-hero-copy">
+          <h1>Grow your<br>money with up to<br>20% interest</h1>
+          <p>Flexible savings options designed to help you grow, plan, and stay in control of your money.</p>
+          <a class="savings-hero-button" href="#savings-plans">Start Saving</a>
+        </div>
+        <div class="savings-hero-art">
+          <img src="assets/images/savings/savings-hero-phone.jpg" alt="FairMoney savings dashboard displayed on a smartphone">
+        </div>
+      </div>
+    </section>
+
+    <section class="savings-product savings-lock" id="fairlock">
+      <div class="savings-content savings-product-grid">
+        <div class="savings-product-copy">
+          <span class="savings-product-label"><span aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="10" width="12" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 10V7a3 3 0 1 1 6 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg></span> FairLock</span>
+          <h2>Fixed Deposits,<br>Earn up to 20%</h2>
+          <a class="savings-product-button" href="#savings-calculator" data-product-selector="fairlock">Explore FairLock</a>
+        </div>
+        <img class="savings-product-image" src="assets/images/savings/savings-fairlock.jpg" alt="FairLock savings screen with fixed-deposit plans">
+      </div>
+      <div class="savings-content savings-benefits" aria-label="FairLock benefits">
+        <article class="savings-benefit">
+          <span class="savings-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 3v4m8-4v4M4 10h16m-9 4v4m0 0 3-2m-3 2-3-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <h3>Choose Lock<br>Duration</h3><p>Save for 7 to 365 days based on your savings goal.</p>
+        </article>
+        <article class="savings-benefit">
+          <span class="savings-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 7v5l3 2m3-11 2 2-2 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <h3>Fixed returns</h3><p>Know exactly how much you'll earn from day one. No surprises.</p>
+        </article>
+        <article class="savings-benefit">
+          <span class="savings-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10V7a4 4 0 1 1 8 0v3m-4 4v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <h3>Build Discipline</h3><p>Lock funds to avoid impulsive spending.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="savings-product savings-target" id="fairtarget">
+      <div class="savings-content savings-product-grid savings-product-grid-reversed">
+        <img class="savings-product-image" src="assets/images/savings/savings-fairtarget.jpg" alt="A customer using the FairTarget savings plan on a phone">
+        <div class="savings-product-copy">
+          <span class="savings-product-label"><span aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="11" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 7 5-4m-4 0h4v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span> FairTarget</span>
+          <h2>Save and<br>Reach your<br>Goals Faster</h2>
+          <a class="savings-product-button" href="#savings-calculator" data-product-selector="fairtarget">Explore FairTarget</a>
+        </div>
+      </div>
+      <div class="savings-content savings-benefits" aria-label="FairTarget benefits">
+        <article class="savings-benefit">
+          <span class="savings-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="11" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16 7 5-4m-4 0h4v4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <h3>Goal-based savings</h3><p>Save for rent, school fees, travel, or emergencies.</p>
+        </article>
+        <article class="savings-benefit">
+          <span class="savings-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg></span>
+          <h3>Multiple Targets</h3><p>Create and manage different goals at the same time.</p>
+        </article>
+        <article class="savings-benefit">
+          <span class="savings-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="10" width="12" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 10V7a3 3 0 1 1 6 0v3m-3 4v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <h3>Build Discipline</h3><p>Save at your own pace. Add money anytime in amounts that work for you.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="savings-product savings-save" id="fairsave">
+      <div class="savings-content savings-product-grid">
+        <div class="savings-product-copy">
+          <span class="savings-product-label"><span aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 6V4h8v2m-5 5h5m-5 3h5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span> FairSave</span>
+          <h2>Flexible<br>Savings,<br>14% Returns</h2>
+          <a class="savings-product-button" href="#savings-calculator" data-product-selector="fairsave">Explore FairSave</a>
+        </div>
+        <img class="savings-product-image" src="assets/images/savings/savings-fairsave.jpg" alt="A customer holding a phone with the FairSave app open">
+      </div>
+      <div class="savings-content savings-benefits" aria-label="FairSave benefits">
+        <article class="savings-benefit">
+          <span class="savings-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 8h14v12H5zM8 8V5h8v3m-4 4v4m-2-2 2 2 2-2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <h3>Withdraw Anytime</h3><p>Access your funds whenever you need them.</p>
+        </article>
+        <article class="savings-benefit">
+          <span class="savings-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 9v4l2.5 1.5M9 3h6M12 3v2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <h3>Automatic Savings</h3><p>Set rules to save daily, weekly, or monthly.</p>
+        </article>
+        <article class="savings-benefit">
+          <span class="savings-benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8c0-2 3.6-4 8-4s8 2 8 4-3.6 4-8 4-8-2-8-4Zm0 0v8c0 2 3.6 4 8 4s8-2 8-4V8m-16 4c0 2 3.6 4 8 4s8-2 8-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+          <h3>No Minimum Balance</h3><p>Start saving with any amount that works for you.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="savings-comparison" id="savings-plans">
+      <div class="savings-content">
+        <h2>All you need to know about FairMoney's<br class="desktop-break"> savings options</h2>
+        <div class="savings-table-wrap" role="region" aria-label="Compare FairMoney savings options" tabindex="0">
+          <table class="savings-table">
+            <thead>
+              <tr>
+                <th scope="col">Feature</th>
+                <th scope="col"><span class="table-product-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 6V4h8v2" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>FairSave</th>
+                <th scope="col"><span class="table-product-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="11" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="11" cy="12" r="1.5" fill="currentColor"/></svg></span>FairTarget</th>
+                <th scope="col"><span class="table-product-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="6" y="10" width="12" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 10V7a3 3 0 1 1 6 0v3" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>FairLock</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Best for</th><td>Everyday savings &amp; emergencies</td><td>Saving towards specific goals</td><td>Fixed deposits &amp; disciplined saving</td></tr>
+              <tr><th scope="row">Interest rate</th><td>Up to 14% p.a.</td><td>Up to 20% p.a.</td><td>Up to 20% p.a.</td></tr>
+              <tr><th scope="row">Savings type</th><td>Flexible savings</td><td>Goal-based savings</td><td>Fixed deposit savings</td></tr>
+              <tr><th scope="row">Access to funds</th><td>Withdraw anytime, no penalties</td><td>Flexible access while saving</td><td>Locked until maturity</td></tr>
+              <tr><th scope="row">Savings duration</th><td>No fixed duration</td><td>User-defined goal duration</td><td>7 – 365 days</td></tr>
+              <tr><th scope="row">Interest payout</th><td>Interest accrues daily</td><td>Earns as you save</td><td>Choose interest upfront or at maturity</td></tr>
+              <tr><th scope="row">Minimum balance</th><td>No minimum</td><td>No minimum</td><td>No minimum balance</td></tr>
+              <tr><th scope="row">Automatic savings</th><td>Yes (daily, weekly, monthly)</td><td>Yes (based on plan schedule)</td><td>No</td></tr>
+              <tr><th scope="row">Multiple plans</th><td>Single flexible account</td><td>Multiple goals at once</td><td>Multiple fixed deposit plans</td></tr>
+              <tr><th scope="row">Discipline level</th><td>Low</td><td>Medium</td><td>High</td></tr>
+              <tr><th scope="row">Ideal use cases</th><td>Emergency funds, short-term needs</td><td>Rent, school fees, travel, big expenses</td><td>Bonuses, lump sums, long-term savings</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="savings-table-actions">
+          <a href="#savings-calculator" data-product-selector="fairsave">Start FairSave</a>
+          <a href="#savings-calculator" data-product-selector="fairtarget">Start FairTarget</a>
+          <a href="#savings-calculator" data-product-selector="fairlock">Start FairLock</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="savings-calculator-section" id="savings-calculator">
+      <h2 class="visually-hidden">Savings calculator</h2>
+      <div class="savings-content savings-calculator">
+        <form class="savings-calculator-form" id="savingsCalculatorForm" novalidate>
+          <div class="savings-tabs" role="group" aria-label="Choose a savings product">
+            <button type="button" class="savings-tab is-active" data-savings-product="fairlock" aria-pressed="true">FairLock</button>
+            <button type="button" class="savings-tab" data-savings-product="fairsave" aria-pressed="false">FairSave</button>
+            <button type="button" class="savings-tab" data-savings-product="fairtarget" aria-pressed="false">FairTarget</button>
+          </div>
+          <div class="savings-calculator-card">
+            <h3 id="calculatorProductName">FairLock</h3>
+            <label for="savingsAmount">Enter savings amount (NGN)</label>
+            <input id="savingsAmount" name="amount" type="text" inputmode="numeric" autocomplete="off" value="1,000,000" aria-describedby="savingsCalcMessage">
+            <label for="savingsDuration">Select duration</label>
+            <select id="savingsDuration" name="duration">
+              <option value="7">7 days</option>
+              <option value="30">30 days</option>
+              <option value="90">90 days</option>
+              <option value="180">180 days</option>
+              <option value="365" selected>365 days</option>
+            </select>
+            <p class="savings-rate">Interest: <strong id="calculatorRate">20% Per annum</strong></p>
+            <div class="savings-calculator-actions">
+              <button class="savings-calculate-button" type="submit">Calculate</button>
+              <button class="savings-clear-button" type="button" id="clearSavingsCalculator">Clear</button>
+            </div>
+            <p class="savings-calculator-message" id="savingsCalcMessage" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+        <div class="savings-calculator-result" aria-live="polite">
+          <span class="calculator-piggy" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M7 12.5c1.2-3 4.2-5 8.5-5 4.7 0 8.5 2.5 9.5 6.5h2v5h-2.5c-.7 1.4-1.8 2.4-3.2 3v3h-4v-2h-5v2h-4v-3.5c-2-1.2-3.2-3.2-3.2-5.7 0-1.1.3-2.2.8-3.1L4 10h4l-1 2.5Zm12-1.5v3h3m-11 4h.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <p>Total earned</p>
+          <output id="savingsTotal" for="savingsAmount savingsDuration">₦1,200,000</output>
+          <div class="savings-calculation-card">
+            <h3>Savings calculations</h3>
+            <dl>
+              <dt>Savings amount</dt><dd id="savingsPrincipal">₦1,000,000</dd>
+              <dt>Duration</dt><dd id="savingsDurationOutput">365 Days</dd>
+              <dt>Interest</dt><dd id="savingsInterest">₦200,000</dd>
+              <dt class="total-label">Total earned</dt><dd class="total-value" id="savingsTotalDetail">₦1,200,000</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+      <p class="savings-estimate-note">Illustrative estimate based on a lump-sum deposit and the displayed annual rate. Actual returns depend on your selected plan and its terms.</p>
+    </section>
+
+    <section class="savings-download">
+      <div class="savings-content savings-download-grid">
+        <img class="savings-download-phone" src="assets/images/phone-mockup.png" alt="FairMoney mobile app on a smartphone">
+        <div class="savings-download-copy">
+          <h2>Start saving with<br>FairMoney today</h2>
+          <p>Get a live taste of what it feels like to use our product to solve various problems.</p>
+          <div class="savings-store-links">
+            <a class="savings-store-google" href="https://play.google.com/store/apps/details?gl=ng&amp;hl=en&amp;id=ng.com.fairmoney.fairmoney" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34A853" d="M2.8 2.2v19.6L13.6 12z"/><path fill="#4285F4" d="m2.8 2.2 13.1 7.6-2.3 2.2z"/><path fill="#FBBC04" d="m13.6 12 2.3 2.2-13.1 7.6z"/><path fill="#EA4335" d="m15.9 9.8 4.3 2.5c.8.5.8 1 0 1.5l-4.3 2.4-2.3-2.2z"/></svg>
+              Google Play
+            </a>
+            <a class="savings-store-apple" href="https://apps.apple.com/gb/app/fairmoney-loan-app-in-nigeria/id6456485223" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.7c0-2.1 1.7-3.1 1.8-3.2-1-1.5-2.6-1.7-3.2-1.7-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.6 0-3.1 1-3.9 2.4-1.7 2.9-.4 7.2 1.2 9.6.8 1.2 1.7 2.5 2.9 2.4 1.1 0 1.6-.7 3-.7s1.9.7 3.1.7 2-1.2 2.8-2.4c.9-1.3 1.2-2.6 1.2-2.7-.1 0-2.5-1-2.5-4.4ZM14.1 6.3c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.8 1.4-.6.7-1.2 1.8-1.1 2.9 1.1.1 2.2-.5 2.9-1.3Z"/></svg>
+              App Store
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer savings-footer">
+    <div class="container footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand-col">
+          <a class="footer-brand" href="index.html"><img src="assets/images/business/fairmoney-logo-DR-jkARz.png" alt="FairMoney"></a>
+          <p>28 Pade Odanye Close,<br>Adeniyi Jones, Ikeja, Lagos</p>
+          <div class="socials">
+            <a href="https://www.linkedin.com/company/fairmoney" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5V19M5 5.2v.1M10 19v-6.3c0-2.4 1.5-3.7 3.5-3.7 2.1 0 3.5 1.4 3.5 4V19M10 9v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+            <a href="https://www.facebook.com/FairMoneyNg" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 20v-7h2.5l.5-3H14V8.2c0-1 .3-1.7 1.8-1.7H17V3.8c-.3-.1-1.3-.2-2.4-.2-2.4 0-4 1.5-4 4.2V10H8v3h2.6v7H14z" fill="currentColor"/></svg></a>
+            <a href="https://www.instagram.com/fairmoneyng/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="7" r="1" fill="currentColor"/></svg></a>
+            <a href="https://www.youtube.com/@fairmoneymicrofinancebank7091" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg></a>
+          </div>
+          <div class="store-row footer-store">
+            <a href="https://play.google.com/store/apps/details?gl=ng&amp;hl=en&amp;id=ng.com.fairmoney.fairmoney" target="_blank" rel="noopener"><img src="assets/images/google-play.png" alt="Google Play"></a>
+            <a href="https://apps.apple.com/gb/app/fairmoney-loan-app-in-nigeria/id6456485223" target="_blank" rel="noopener"><img src="assets/images/app-store.png" alt="App Store"></a>
+          </div>
+          <p class="savings-copyright">All rights reserved. © 2026 FairMoney</p>
+        </div>
+        <div class="footer-col footer-compliance">
+          <h3>Compliance</h3>
+          <span class="compliance-label">LICENSED BY</span>
+          <div class="compliance-mark"><img src="assets/images/business/cbn-logo-updated-DFyqJuLY.png" alt="Central Bank of Nigeria"><span>Central Bank of Nigeria</span></div>
+          <span class="compliance-label">DEPOSITS INSURED BY</span>
+          <div class="compliance-mark"><img src="assets/images/business/ndic-logo-updated-h6NStarR.png" alt="Nigeria Deposit Insurance Corporation"></div>
+        </div>
+        <div class="footer-col">
+          <h3>Link</h3><a href="index.html">Home</a><a href="business.html">FairMoney Business</a><a href="asset-finance.html">Asset Finance</a><a href="#">Our Company</a><a href="#">Contact Us</a><a href="#">FAQs</a>
+        </div>
+        <div class="footer-col">
+          <h3>Products</h3><a href="banking.html">Banking</a><a href="#">Personal Loans</a><a href="#">Business Loans</a><a href="savings.html">Savings</a><a href="#">FlexiCredit</a>
+        </div>
+        <div class="footer-col">
+          <h3>Legal &amp; Compliance</h3><a href="#">Terms and Conditions</a><a href="#">Privacy Policy</a><a href="#">Cookie Policy</a><a href="#">Whistleblower Policy</a><a href="#">FlexiCredit Terms and Conditions</a><a href="#">Cookie Preferences</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+  <aside class="scroll-download-bar" aria-label="Download FairMoney" aria-hidden="true">
+    <div class="scroll-download-content">
+      <div><strong>Ready to take control of your finances?</strong><span>Join over 20 million Nigerians banking with FairMoney</span></div>
+      <a href="download.html">Download the App</a>
+      <a href="banking.html">Start without downloading</a>
+      <button type="button" aria-label="Dismiss download prompt">&times;</button>
+    </div>
+  </aside>
+  <script src="js/mobile-menu.js"></script>
+  <script src="js/savings-calculator.js"></script>
+  <script src="js/scroll-download.js"></script>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1E1F26">
+  <title>FairMoney Banking - Banking that works for everyday life</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=5">
+</head>
+<body class="banking-site">
+  <div class="banking-announcement"><span>Smart banking for everyday life</span><a href="download.html">Get the app</a></div>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="FairMoney homepage"><img src="assets/images/favicon.png" alt="" class="brand-mark"><span>FairMoney</span></a>
+      <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+        <details class="personal-menu">
+          <summary class="personal-toggle active"><span>Personal</span><span class="personal-chev" aria-hidden="true"></span></summary>
+          <div class="personal-dropdown" aria-label="Personal services">
+            <input class="personal-state" type="radio" name="personal-products" id="personal-lending">
+            <input class="personal-state" type="radio" name="personal-products" id="personal-savings">
+            <input class="personal-state" type="radio" name="personal-products" id="personal-help">
+            <div class="personal-options">
+              <a class="personal-option" href="banking.html"><span class="dropdown-icon banking-icon">B</span><span>Banking</span></a>
+              <label class="personal-option" for="personal-lending"><span class="dropdown-icon lending-icon">L</span><span>Lending</span><span class="dropdown-arrow" aria-hidden="true"></span></label>
+              <label class="personal-option" for="personal-savings"><span class="dropdown-icon savings-icon">S</span><span>Savings</span><span class="dropdown-arrow" aria-hidden="true"></span></label>
+              <a class="personal-option" href="#"><span class="dropdown-icon about-icon">G</span><span>Blog and guides</span></a>
+              <a class="personal-option" href="#"><span class="dropdown-icon about-icon">A</span><span>About Us</span></a>
+              <label class="personal-option" for="personal-help"><span class="dropdown-icon support-icon">?</span><span>Help and Support</span><span class="dropdown-arrow" aria-hidden="true"></span></label>
+            </div>
+            <div class="personal-detail">
+              <section class="personal-panel" data-personal-panel="lending"><h2>Lending</h2><a href="#">Lending Overview</a><a href="#">FlexiCredit</a><a href="#">Consumer Loans</a></section>
+              <section class="personal-panel" data-personal-panel="savings"><h2>Savings</h2><a href="savings.html">Savings Overview</a><a href="#">FairLock</a><a href="#">FairSave</a><a href="#">FairTarget</a></section>
+              <section class="personal-panel" data-personal-panel="help"><h2>Help and<br>Support</h2><a href="#">Contact Us</a><a href="#">FAQs</a><a href="#">Privacy Policy</a><a href="#">Terms and Conditions</a><a href="#">FlexiCredit Terms and Conditions</a><a href="#">Whistleblower Policy</a></section>
+            </div>
+          </div>
+        </details>
+        <details class="business-menu" id="businessMenu">
+          <summary class="business-toggle"><span>Business</span><span class="chev" aria-hidden="true"></span></summary>
+          <div class="business-dropdown" id="businessDropdown" role="menu" aria-label="Business services">
+            <a href="business.html" role="menuitem"><span class="business-dropdown-icon">B</span><span>FairMoney Business</span></a>
+            <a href="#" role="menuitem"><span class="business-dropdown-icon">P</span><span>Payments &amp; POS</span></a>
+            <a href="#" role="menuitem"><span class="business-dropdown-icon">S</span><span>Business Savings</span></a>
+            <a href="#" role="menuitem"><span class="business-dropdown-icon">L</span><span>Business Loans</span></a>
+            <a href="#" role="menuitem"><span class="business-dropdown-icon">A</span><span>Business Banking</span></a>
+            <a href="#" role="menuitem"><span class="business-dropdown-icon">A</span><span>About Us</span></a>
+          </div>
+        </details>
+      </nav>
+      <div class="nav-actions"><a class="nav-download" href="download.html">Download the app</a></div>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenuPanel"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+  <button class="mobile-menu-backdrop" id="mobileMenuBackdrop" type="button" aria-label="Close navigation menu" aria-hidden="true" tabindex="-1"></button>
+  <aside class="mobile-menu-panel" id="mobileMenuPanel" role="dialog" aria-modal="true" aria-labelledby="mobileMenuTitle" aria-hidden="true" inert>
+    <div class="mobile-menu-header"><span id="mobileMenuTitle">FairMoney</span><button class="mobile-menu-close" id="mobileMenuClose" type="button" aria-label="Close navigation menu">&times;</button></div>
+    <div class="mobile-menu-content">
+      <details class="mobile-menu-group" open><summary>Personal</summary><a class="mobile-menu-link" href="banking.html">Banking</a><a class="mobile-menu-link" href="savings.html">Savings</a><a class="mobile-menu-link" href="#">Personal Loans</a></details>
+      <details class="mobile-menu-group"><summary>Business</summary><a class="mobile-menu-link" href="business.html">FairMoney Business</a><a class="mobile-menu-link" href="#">Payments &amp; POS</a><a class="mobile-menu-link" href="#">Business Loans</a><a class="mobile-menu-link" href="#">Business Savings</a></details>
+    </div>
+  </aside>
+
+  <main class="approved-page banking-page">
+    <section class="approved-hero banking-hero" id="banking-hero">
+      <div class="approved-container banking-hero-grid">
+        <div class="banking-hero-copy">
+          <h1>Banking that works for everyday life</h1>
+          <p class="approved-lead">Send, spend, pay bills, and stay in control with one smart account.</p>
+          <a class="approved-button approved-button-primary" href="download.html">Open an account</a>
+        </div>
+        <img src="assets/images/banking-hero-phone-CYPW4C6z.png" alt="FairMoney app dashboard">
+      </div>
+    </section>
+
+    <section class="approved-section">
+      <div class="approved-container">
+        <div class="approved-heading"><h2>Your everyday money <em>made simple</em></h2><p>Instant deposits, seamless transfers and effortless payments designed to keep your finances moving smoothly.</p></div>
+        <div class="approved-card-row">
+          <article class="approved-feature-card"><img src="assets/images/banking-user-1-R4MAs6R6.png" alt="A Nigerian woman using her FairMoney app"><div><h3>Deposits</h3><p>Add and receive money instantly, anytime you need it.</p></div></article>
+          <article class="approved-feature-card"><img src="assets/images/banking-user-2-3otPTAbg.png" alt="A Nigerian man using his FairMoney app"><div><h3>Transfers</h3><p>Send money to any Nigerian bank quickly and securely, whenever you need to.</p></div></article>
+          <article class="approved-feature-card"><img src="assets/images/banking-user-3-CSREyrSF.png" alt="A Nigerian woman using her phone while wearing headphones"><div><h3>Bill Payments</h3><p>Buy airtime, data, electricity and cable TV easily, with cashback on every bill.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="approved-section banking-card-section">
+      <div class="approved-container bank-card-heading">
+        <h2>A card that<br>gives you more!</h2>
+        <img src="assets/images/atm-card-BIb8aIMQ.png" alt="FairMoney debit card">
+      </div>
+    </section>
+
+    <section class="approved-section banking-card-benefits" aria-label="FairMoney card benefits">
+      <div class="approved-container approved-card-row">
+        <article class="approved-feature-card"><img src="assets/images/banking-user-1-R4MAs6R6.png" alt="FairMoney customer paying with her phone"><div><h3>Use it anywhere</h3><p>Pay online or in-store with ease.</p></div></article>
+        <article class="approved-feature-card"><img src="assets/images/banking-user-2-3otPTAbg.png" alt="FairMoney customer checking his phone"><div><h3>Instant alerts</h3><p>Get real-time notifications for every transaction on your account.</p></div></article>
+        <article class="approved-feature-card physical-card-feature"><img src="assets/images/atm-card-BIb8aIMQ.png" alt="Green FairMoney physical debit card"><div><h3>Physical Card</h3><p>Request a physical card and get it delivered to your doorstep.</p></div></article>
+      </div>
+    </section>
+
+    <section class="approved-section banking-security">
+      <div class="approved-container">
+        <div class="approved-heading approved-center-heading"><h2>Security &amp; Fraud Protection</h2></div>
+        <div class="security-grid">
+          <article><span class="security-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 5.5 6v5.3c0 4.2 2.7 7.7 6.5 9.7 3.8-2 6.5-5.5 6.5-9.7V6L12 3Zm-2.8 9.1 1.8 1.8 3.8-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>Biometrics</h3><p>Use your fingerprint to unlock your app and approve actions securely.</p></article>
+          <article><span class="security-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 12s3-6 8.5-6 8.5 6 8.5 6-3 6-8.5 6-8.5-6-8.5-6Z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><h3>Face Verification</h3><p>Access your account using face verification for an extra layer of protection.</p></article>
+          <article><span class="security-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-2.5 7-2.5 9h17C20.5 16 18 16 18 9ZM10 21h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><h3>Instant notifications</h3><p>Receive real-time alerts for every transfer, payment, or login attempt.</p></article>
+          <article><span class="security-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="6" width="16" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 10h16M8 15h3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><h3>Card controls</h3><p>Block your card instantly from the app if it is lost or compromised.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="approved-section banking-download">
+      <div class="approved-container banking-download-grid">
+        <img src="assets/images/phone-mockup.png" alt="FairMoney banking app displayed on a smartphone">
+        <div><h2>Your new way to bank starts here</h2><p>All your money in one app. Send, spend and save with ease.</p><a class="approved-button banking-download-button" href="download.html">Download the app now</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer banking-footer">
+    <div class="container footer-inner">
+      <div class="footer-grid">
+        <div class="footer-brand-col"><a class="footer-brand" href="index.html"><img src="assets/images/favicon.png" alt=""><span>FairMoney</span></a><p>28 Pade Odanye Close,<br>Adeniyi Jones, Ikeja, Lagos</p><div class="socials"><a href="https://www.linkedin.com/company/fairmoney" aria-label="LinkedIn">in</a><a href="https://www.facebook.com/FairMoneyNg" aria-label="Facebook">f</a><a href="https://www.instagram.com/fairmoneyng/" aria-label="Instagram">◎</a><a href="https://www.youtube.com/@fairmoneymicrofinancebank7091" aria-label="YouTube">▶</a></div><div class="store-row footer-store"><a href="https://play.google.com/store/apps/details?gl=ng&amp;hl=en&amp;id=ng.com.fairmoney.fairmoney" target="_blank" rel="noopener"><img src="assets/images/google-play.png" alt="Google Play"></a><a href="https://apps.apple.com/gb/app/fairmoney-loan-app-in-nigeria/id6456485223" target="_blank" rel="noopener"><img src="assets/images/app-store.png" alt="App Store"></a></div></div>
+        <div class="footer-col footer-compliance"><h3>Compliance</h3><img src="assets/images/business/cbn-logo-updated-DFyqJuLY.png" alt="Central Bank of Nigeria"><p>Licensed by the Central Bank of Nigeria</p><img src="assets/images/business/ndic-logo-updated-h6NStarR.png" alt="Nigeria Deposit Insurance Corporation"><p>Deposits insured by NDIC</p></div>
+        <div class="footer-col"><h3>Link</h3><a href="index.html">Home</a><a href="business.html">FairMoney Business</a><a href="asset-finance.html">Asset Finance</a><a href="#">Our Company</a><a href="#">Contact Us</a><a href="#">FAQs</a></div>
+        <div class="footer-col"><h3>Products</h3><a href="banking.html">Banking</a><a href="#">Personal Loan</a><a href="#">Business Loan</a><a href="#">Business Savings</a><a href="#">Business POS</a><a href="savings.html">Savings</a><a href="#">FlexiCredit</a></div>
+        <div class="footer-col"><h3>Legal &amp; Compliance</h3><a href="#">Terms and Conditions</a><a href="#">Privacy Policy</a><a href="#">Cookie Policy</a><a href="#">Whistleblower Policy</a><a href="#">FlexiCredit Terms and Conditions</a><a href="#">Cookie Preferences</a></div>
+      </div>
+      <div class="copyright">All rights reserved. © 2026 FairMoney</div>
+    </div>
+  </footer>
+  <aside class="scroll-download-bar" aria-label="Download FairMoney" aria-hidden="true">
+    <div class="scroll-download-content">
+      <div><strong>Ready to take control of your finances?</strong><span>Join over 20 million Nigerians banking with FairMoney</span></div>
+      <a href="download.html">Download the App</a>
+      <a href="banking.html">Start without downloading</a>
+      <button type="button" aria-label="Dismiss download prompt">&times;</button>
+    </div>
+  </aside>
+  <script src="js/mobile-menu.js"></script>
+  <script src="js/scroll-download.js"></script>
+</body>
+</html>

@@ -9,46 +9,184 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/style.css?v=5">
 </head>
 <body>
   <header class="site-header">
     <div class="container nav-wrap">
-      <a class="brand" href="#" aria-label="FairMoney homepage">
+      <a class="brand" href="index.html" aria-label="FairMoney homepage">
         <img src="assets/images/favicon.png" alt="" class="brand-mark">
         <span>FairMoney</span>
       </a>
       <nav class="main-nav" id="mainNav" aria-label="Main navigation">
-        <a class="active" href="#personal" aria-label="Personal">
-          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M5.5 20c.6-4.2 3-6.3 6.5-6.3S17.9 15.8 18.5 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
-          <span>Personal</span>
-        </a>
-        <a href="#business" aria-label="Business">
-          <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9 6V4h6v2M3.5 11.5h17M10 10h4v3h-4z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
-          <span>Business</span>
-          <span class="chev" aria-hidden="true"></span>
-        </a>
+        <details class="personal-menu">
+          <summary class="personal-toggle active" aria-label="Personal banking">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7.5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M5.5 20c.6-4.2 3-6.3 6.5-6.3S17.9 15.8 18.5 20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+            <span>Personal</span>
+            <span class="personal-chev" aria-hidden="true"></span>
+          </summary>
+          <div class="personal-dropdown" id="personalDropdown" role="region" aria-label="Personal services">
+            <input class="personal-state" type="radio" name="personal-products" id="personal-lending">
+            <input class="personal-state" type="radio" name="personal-products" id="personal-savings">
+            <input class="personal-state" type="radio" name="personal-products" id="personal-help">
+            <div class="personal-options">
+              <a class="personal-option is-active" href="banking.html">
+                <span class="dropdown-icon banking-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10h18M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 18h18M12 4l9 4H3l9-4z" fill="currentColor"/></svg></span>
+                <span>Banking</span>
+              </a>
+              <label class="personal-option" for="personal-lending">
+                <span class="dropdown-icon lending-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5 5 7v5.5c0 4 2.8 6.7 7 8 4.2-1.3 7-4 7-8V7l-7-3.5zM9 12h6M12 9v6" fill="currentColor"/></svg></span>
+                <span>Lending</span>
+                <span class="dropdown-arrow" aria-hidden="true"></span>
+              </label>
+              <label class="personal-option" for="personal-savings">
+                <span class="dropdown-icon savings-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 10c0-2.8 3.1-5 7-5s7 2.2 7 5v2c0 3.3-3.1 6-7 6s-7-2.7-7-6v-2zM7 9.5c1.5 1 3 1.5 5 1.5s3.5-.5 5-1.5M9 15h6M3.5 11H2v4h3" fill="currentColor"/></svg></span>
+                <span>Savings</span>
+                <span class="dropdown-arrow" aria-hidden="true"></span>
+              </label>
+              <a class="personal-option" href="#">
+                <span class="dropdown-icon blog-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 5h14v14H5zM8 9h8M8 12h8M8 15h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>Blog</span>
+              </a>
+              <a class="personal-option" href="#">
+                <span class="dropdown-icon about-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11M8 20v-7h8v7M10 10h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                <span>About Us</span>
+              </a>
+              <label class="personal-option" for="personal-help">
+                <span class="dropdown-icon support-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zm-2.5 6a2.5 2.5 0 015 0c0 2-2.5 2-2.5 4M12 16.5v.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+                <span>Help and Support</span>
+                <span class="dropdown-arrow" aria-hidden="true"></span>
+              </label>
+            </div>
+            <div class="personal-detail" id="personalDetail">
+              <section class="personal-panel" data-personal-panel="lending">
+                <h2>Lending</h2>
+                <a href="#">Lending Overview</a>
+                <a href="#">FlexiCredit</a>
+                <a href="#">Consumer Loans</a>
+              </section>
+              <section class="personal-panel" data-personal-panel="savings">
+                <h2>Savings</h2>
+                <a href="savings.html">Savings Overview</a>
+                <a href="#">FairLock</a>
+                <a href="#">FairSave</a>
+                <a href="#">FairTarget</a>
+              </section>
+              <section class="personal-panel" data-personal-panel="help">
+                <h2>Help and<br>Support</h2>
+                <a href="#">Contact Us</a>
+                <a href="#">FAQs</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms and Conditions</a>
+                <a href="#">FlexiCredit Terms and Conditions</a>
+                <a href="#">Whistleblower Policy</a>
+              </section>
+            </div>
+          </div>
+        </details>
+        <details class="business-menu" id="businessMenu">
+          <summary class="business-toggle">
+            <svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9 6V4h6v2M3.5 11.5h17M10 10h4v3h-4z" fill="none" stroke="currentColor" stroke-width="1.7"/></svg>
+            <span>Business</span>
+            <span class="chev" aria-hidden="true"></span>
+          </summary>
+          <div class="business-dropdown" id="businessDropdown" role="menu" aria-label="Business services">
+            <a href="business.html" role="menuitem">
+              <span class="business-dropdown-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10h18M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 18h18M12 4l9 4H3l9-4z" fill="currentColor"/></svg></span>
+              <span>FairMoney Business</span>
+            </a>
+            <a href="#" role="menuitem">
+              <span class="business-dropdown-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 10h16M8 15h3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+              <span>Payments &amp; POS</span>
+            </a>
+            <a href="#" role="menuitem">
+              <span class="business-dropdown-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 10c0-2.8 3.1-5 7-5s7 2.2 7 5v2c0 3.3-3.1 6-7 6s-7-2.7-7-6v-2zM7 9.5c1.5 1 3 1.5 5 1.5s3.5-.5 5-1.5M9 15h6M3.5 11H2v4h3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span>Business Savings</span>
+            </a>
+            <a href="#" role="menuitem">
+              <span class="business-dropdown-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 20V9l8-5 8 5v11M8 20v-7h8v7M10 10h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span>About Us</span>
+            </a>
+            <a href="#" role="menuitem">
+              <span class="business-dropdown-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3.5h8l4 4V20H6zM14 3.5v4h4M9 12h6M9 15.5h6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span>Terms and Conditions</span>
+            </a>
+            <a href="#" role="menuitem">
+              <span class="business-dropdown-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 10h18M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 18h18M12 4l9 4H3l9-4z" fill="currentColor"/></svg></span>
+              <span>Business Banking</span>
+            </a>
+            <a href="#" role="menuitem">
+              <span class="business-dropdown-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3.5 5 7v5.5c0 4 2.8 6.7 7 8 4.2-1.3 7-4 7-8V7l-7-3.5zM9 12h6M12 9v6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+              <span>Business Loans</span>
+            </a>
+            <a href="#" role="menuitem">
+              <span class="business-dropdown-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zm-2.5 6a2.5 2.5 0 015 0c0 2-2.5 2-2.5 4M12 16.5v.1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+              <span>Help and Support</span>
+            </a>
+          </div>
+        </details>
       </nav>
       <div class="nav-actions">
-        <a class="country" href="#"><span class="nigeria"></span>NGN <span class="chev"></span></a>
-        <a class="nav-download" href="#download">Download the app</a>
+        <div class="country-picker">
+          <div class="country" aria-label="Nigeria currency">
+            <span class="country-flag country-flag-ng" aria-hidden="true"></span>
+            <span>NGN</span>
+          </div>
+        </div>
+        <a class="nav-download" href="download.html">Download the app</a>
       </div>
-      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mainNav"><span></span><span></span><span></span></button>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenuPanel"><span></span><span></span><span></span></button>
     </div>
   </header>
 
-  <main>
+  <button class="mobile-menu-backdrop" id="mobileMenuBackdrop" type="button" aria-label="Close navigation menu" aria-hidden="true" tabindex="-1"></button>
+  <aside class="mobile-menu-panel" id="mobileMenuPanel" role="dialog" aria-modal="true" aria-labelledby="mobileMenuTitle" aria-hidden="true" inert>
+    <div class="mobile-menu-header">
+      <span id="mobileMenuTitle">FairMoney</span>
+      <button class="mobile-menu-close" id="mobileMenuClose" type="button" aria-label="Close navigation menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <div class="mobile-menu-content">
+      <details class="mobile-menu-group" open>
+        <summary>Personal</summary>
+        <a class="mobile-menu-link" href="banking.html">Banking</a>
+        <a class="mobile-menu-link" href="#">Personal Loans</a>
+        <a class="mobile-menu-link" href="#">FlexiCredit</a>
+        <a class="mobile-menu-link" href="#">Consumer Loans</a>
+        <a class="mobile-menu-link" href="savings.html">Savings</a>
+        <a class="mobile-menu-link" href="#">FairLock</a>
+        <a class="mobile-menu-link" href="#">FairSave</a>
+        <a class="mobile-menu-link" href="#">FairTarget</a>
+        <a class="mobile-menu-link" href="#">Blog and guides</a>
+        <a class="mobile-menu-link" href="#">FAQs</a>
+        <a class="mobile-menu-link" href="#">Contact Us</a>
+      </details>
+      <details class="mobile-menu-group">
+        <summary>Business</summary>
+        <a class="mobile-menu-link" href="business.html">FairMoney Business</a>
+        <a class="mobile-menu-link" href="#">Business Banking</a>
+        <a class="mobile-menu-link" href="#">Payments &amp; POS</a>
+        <a class="mobile-menu-link" href="#">Business Loans</a>
+        <a class="mobile-menu-link" href="#">Business Savings</a>
+        <a class="mobile-menu-link" href="#">About Us</a>
+        <a class="mobile-menu-link" href="#">Help and Support</a>
+      </details>
+    </div>
+  </aside>
+
+  <main id="pageContent">
     <section class="hero" id="personal">
       <div class="container hero-inner">
         <h1>Smarter Banking Starts Here</h1>
         <p>Access credit smoothly. Build stronger savings. Enjoy banking without friction.</p>
         <div class="hero-actions">
-          <a class="button button-green" href="#download">Download the app</a>
-          <a class="button button-white" href="#steps">Start without downloading</a>
+          <a class="button button-green" href="download.html">Download the app</a>
+          <a class="button button-white" href="banking.html">Start without downloading</a>
         </div>
         <img class="hero-image" src="assets/images/hero-man.jpg" alt="A man holding a smartphone">
         <div class="store-row hero-store" id="download">
-          <a href="https://play.google.com/store/apps/details?gl=ng&hl=en&id=ng.com.fairmoney.fairmoney" target="_blank" rel="noopener"><img src="assets/images/google-play.png" alt="Get it on Google Play"></a>
+          <a href="https://play.google.com/store/apps/details?gl=ng&amp;hl=en&amp;id=ng.com.fairmoney.fairmoney" target="_blank" rel="noopener"><img src="assets/images/google-play.png" alt="Get it on Google Play"></a>
           <a href="https://apps.apple.com/gb/app/fairmoney-loan-app-in-nigeria/id6456485223" target="_blank" rel="noopener"><img src="assets/images/app-store.png" alt="Download on the App Store"></a>
           <div class="qr-wrap">
             <div class="qr" aria-label="QR code"></div>
@@ -72,15 +210,42 @@
       <div class="container">
         <h2><span>Banking that supports </span><em>you</em></h2>
         <p class="section-subtitle">Designed to fit into your everyday life</p>
-        <div class="product-viewport" id="productViewport">
-          <div class="product-track" id="productTrack">
-            <article class="product-card"><img src="assets/images/card-savings.png" alt="Easy Savings"><div class="product-shade"></div><div class="product-copy"><h3>Easy Savings</h3><p>Grow your money with high-interest savings designed around your goals.</p></div></article>
-            <article class="product-card"><img src="assets/images/card-flexicredit.png" alt="Flexible Credit"><div class="product-shade"></div><div class="product-copy"><h3>Flexible Credit</h3><p>Access a flexible credit line and pay interest only on what you use.</p></div></article>
-            <article class="product-card"><img src="assets/images/card-cards.png" alt="Cards"><div class="product-shade"></div><div class="product-copy"><h3>Cards</h3><p>Pay online, in store, or withdraw cash anywhere with your FairMoney card.</p></div></article>
-            <article class="product-card"><img src="assets/images/card-bills.png" alt="Bill Payments"><div class="product-shade"></div><div class="product-copy"><h3>Bill Payments</h3><p>Pay bills in seconds and earn cashback on every transaction.</p></div></article>
+        <div class="product-carousel">
+          <input class="product-state" type="radio" name="product-slide" id="product-slide-1" aria-label="Product cards, position 1" checked>
+          <input class="product-state" type="radio" name="product-slide" id="product-slide-2" aria-label="Product cards, position 2">
+          <input class="product-state" type="radio" name="product-slide" id="product-slide-3" aria-label="Product cards, position 3">
+          <input class="product-state" type="radio" name="product-slide" id="product-slide-4" aria-label="Product cards, position 4">
+          <div class="product-viewport" id="productViewport">
+            <div class="product-track" id="productTrack">
+              <a class="product-card" href="savings.html"><img src="assets/images/card-savings.png" alt=""><div class="product-shade"></div><div class="product-copy"><h3>Easy Savings</h3><p>Grow your money with high-interest savings designed around your goals.</p></div></a>
+              <a class="product-card" href="#"><img src="assets/images/card-flexicredit.png" alt=""><div class="product-shade"></div><div class="product-copy"><h3>Flexible Credit</h3><p>Access a flexible credit line and pay interest only on what you use.</p></div></a>
+              <a class="product-card" href="banking.html"><img src="assets/images/card-cards.png" alt=""><div class="product-shade"></div><div class="product-copy"><h3>Cards</h3><p>Pay online, in store, or withdraw cash anywhere with your FairMoney card.</p></div></a>
+              <a class="product-card" href="banking.html"><img src="assets/images/card-bills.png" alt=""><div class="product-shade"></div><div class="product-copy"><h3>Bill Payments</h3><p>Pay bills in seconds and earn cashback on every transaction.</p></div></a>
+            </div>
+          </div>
+          <div class="carousel-controls" aria-label="Product carousel controls">
+            <div class="carousel-control-set controls-one">
+              <span class="carousel-btn is-disabled" aria-hidden="true"><span></span></span>
+              <label class="carousel-btn next next-default" for="product-slide-2" aria-label="Next product cards"><span></span></label>
+              <label class="carousel-btn next next-wide" for="product-slide-4" aria-label="Show remaining product cards"><span></span></label>
+            </div>
+            <div class="carousel-control-set controls-two">
+              <label class="carousel-btn prev" for="product-slide-1" aria-label="Previous product cards"><span></span></label>
+              <label class="carousel-btn next next-default" for="product-slide-3" aria-label="Next product cards"><span></span></label>
+              <label class="carousel-btn next next-mid" for="product-slide-4" aria-label="Show remaining product cards"><span></span></label>
+            </div>
+            <div class="carousel-control-set controls-three">
+              <label class="carousel-btn prev" for="product-slide-2" aria-label="Previous product cards"><span></span></label>
+              <label class="carousel-btn next" for="product-slide-4" aria-label="Next product cards"><span></span></label>
+            </div>
+            <div class="carousel-control-set controls-four">
+              <label class="carousel-btn prev prev-default" for="product-slide-3" aria-label="Previous product cards"><span></span></label>
+              <label class="carousel-btn prev prev-mid" for="product-slide-2" aria-label="Previous product cards"><span></span></label>
+              <label class="carousel-btn prev prev-wide" for="product-slide-1" aria-label="Show first product cards"><span></span></label>
+              <span class="carousel-btn is-disabled" aria-hidden="true"><span></span></span>
+            </div>
           </div>
         </div>
-        <div class="carousel-controls"><button class="carousel-btn prev" id="productPrev" type="button" aria-label="Previous product"><span></span></button><button class="carousel-btn next" id="productNext" type="button" aria-label="Next product"><span></span></button></div>
       </div>
     </section>
 
@@ -88,7 +253,7 @@
       <div class="container">
         <h2>Open a FairMoney account in 3 easy steps</h2>
         <div class="store-row steps-store">
-          <a href="https://play.google.com/store/apps/details?gl=ng&hl=en&id=ng.com.fairmoney.fairmoney" target="_blank" rel="noopener"><img src="assets/images/google-play.png" alt="Get it on Google Play"></a>
+          <a href="https://play.google.com/store/apps/details?gl=ng&amp;hl=en&amp;id=ng.com.fairmoney.fairmoney" target="_blank" rel="noopener"><img src="assets/images/google-play.png" alt="Get it on Google Play"></a>
           <a href="https://apps.apple.com/gb/app/fairmoney-loan-app-in-nigeria/id6456485223" target="_blank" rel="noopener"><img src="assets/images/app-store.png" alt="Download on the App Store"></a>
         </div>
         <div class="steps-layout">
@@ -107,13 +272,13 @@
         <h2>Join 10M+ Nigerians who trust us</h2>
         <div class="testimonial-viewport" id="testimonialViewport">
           <div class="testimonial-track" id="testimonialTrack">
-            <article class="testimonial-card"><div class="person"><img src="assets/images/testimonial-female.jpg" alt=""><div><strong>Grace <i></i></strong><span>@grace_nwankwo</span></div></div><p>FairTarget helped me save for my daughter's school fees. The interest rate @FairMoney offers is simply amazing!</p></article>
-            <article class="testimonial-card"><div class="person"><img src="assets/images/testimonial-2.jpg" alt=""><div><strong>Sarah <i></i></strong><span>@Sarah</span></div></div><p>The peace of mind I get from the security features of @FairMoney is priceless. I can manage my finances with confidence.</p></article>
-            <article class="testimonial-card"><div class="person"><img src="assets/images/testimonial-female.jpg" alt=""><div><strong>daniel <i></i></strong><span>@danosonuga</span></div></div><p>@FairMoney made my life a whole lot better. I am able to easily budget, save for future expenses and also invest.</p></article>
-            <article class="testimonial-card"><div class="person"><img src="assets/images/testimonial-amaka.jpg" alt=""><div><strong>Amaka <i></i></strong><span>@Amaka_ng</span></div></div><p>Customer support is always available and responsive. They helped me resolve my issue within minutes.</p></article>
+            <article class="testimonial-card"><div class="person"><img src="assets/images/testimonial-1.jpg" alt="Grace"><div><strong>Grace <i></i></strong><span>@grace_nwankwo</span></div></div><p>FairTarget helped me save for my daughter's school fees. The interest rate @FairMoney offers is simply amazing!</p></article>
+            <article class="testimonial-card"><div class="person"><img src="assets/images/testimonial-female.jpg" alt="Sarah"><div><strong>Sarah <i></i></strong><span>@Sarah</span></div></div><p>The peace of mind I get from the security features of @FairMoney is priceless. I can manage my finances with confidence, knowing my data is protected.</p></article>
+            <article class="testimonial-card"><div class="person"><img src="assets/images/testimonial-2.jpg" alt="Daniel"><div><strong>daniel <i></i></strong><span>@danosonuga</span></div></div><p>@FairMoney made my life a whole lot better. I am able to easily budget, save for future expenses and also invest in assets I am interested in. Truly a lifesaver.</p></article>
+            <article class="testimonial-card"><div class="person"><img src="assets/images/testimonial-amaka.jpg" alt="Amaka"><div><strong>Amaka <i></i></strong><span>@Amaka_ng</span></div></div><p>Customer support is always available and responsive. They helped me resolve my issue within minutes. I have a question and they respond in no time!</p></article>
+            <article class="testimonial-card"><div class="person"><img src="assets/images/testimonial-michael.jpg" alt="Chuka"><div><strong>Chuka <i></i></strong><span>@Chucks007</span></div></div><p>Managing international transfers has never been easier. With @FairMoney, I can send money abroad quickly and securely, without the usual hassle.</p></article>
           </div>
         </div>
-        <div class="carousel-controls testimonial-controls"><button class="carousel-btn prev" id="testimonialPrev" type="button" aria-label="Previous testimonial"><span></span></button><button class="carousel-btn next" id="testimonialNext" type="button" aria-label="Next testimonial"><span></span></button></div>
       </div>
     </section>
 
@@ -123,7 +288,7 @@
         <h2>Take control of your money today</h2>
         <p>Borrow, save, and manage your finances with one secure banking app.<br>Download the FairMoney app on Play Store or App Store</p>
         <div class="store-row cta-store">
-          <a href="https://play.google.com/store/apps/details?gl=ng&hl=en&id=ng.com.fairmoney.fairmoney" target="_blank" rel="noopener"><img src="assets/images/google-play.png" alt="Get it on Google Play"></a>
+          <a href="https://play.google.com/store/apps/details?gl=ng&amp;hl=en&amp;id=ng.com.fairmoney.fairmoney" target="_blank" rel="noopener"><img src="assets/images/google-play.png" alt="Get it on Google Play"></a>
           <a href="https://apps.apple.com/gb/app/fairmoney-loan-app-in-nigeria/id6456485223" target="_blank" rel="noopener"><img src="assets/images/app-store.png" alt="Download on the App Store"></a>
         </div>
       </div>
@@ -134,23 +299,33 @@
     <div class="container footer-inner">
       <div class="footer-grid">
         <div class="footer-brand-col">
-          <a class="footer-brand" href="#"><img src="assets/images/favicon.png" alt=""><span>FairMoney</span></a>
+          <a class="footer-brand" href="index.html"><img src="assets/images/favicon.png" alt=""><span>FairMoney</span></a>
           <p>20 Reddie Oduneye Close,<br>Adeniyi Jones, Ikeja, Lagos</p>
           <div class="licenses"><span>licensed by CBN</span><b>NDIC</b></div>
           <div class="socials">
-            <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5V19M5 5.2v.1M10 19v-6.3c0-2.4 1.5-3.7 3.5-3.7 2.1 0 3.5 1.4 3.5 4V19M10 9v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
-            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 20v-7h2.5l.5-3H14V8.2c0-1 .3-1.7 1.8-1.7H17V3.8c-.3-.1-1.3-.2-2.4-.2-2.4 0-4 1.5-4 4.2V10H8v3h2.6v7H14z" fill="currentColor"/></svg></a>
-            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="7" r="1" fill="currentColor"/></svg></a>
+            <a href="https://www.linkedin.com/company/fairmoney" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5V19M5 5.2v.1M10 19v-6.3c0-2.4 1.5-3.7 3.5-3.7 2.1 0 3.5 1.4 3.5 4V19M10 9v10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+            <a href="https://www.facebook.com/FairMoneyNg" aria-label="Facebook" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 20v-7h2.5l.5-3H14V8.2c0-1 .3-1.7 1.8-1.7H17V3.8c-.3-.1-1.3-.2-2.4-.2-2.4 0-4 1.5-4 4.2V10H8v3h2.6v7H14z" fill="currentColor"/></svg></a>
+            <a href="https://www.instagram.com/fairmoneyng/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17" cy="7" r="1" fill="currentColor"/></svg></a>
+            <a href="https://www.youtube.com/@fairmoneymicrofinancebank7091" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m10 9 5 3-5 3z" fill="currentColor"/></svg></a>
           </div>
-          <div class="store-row footer-store"><a href="#"><img src="assets/images/google-play.png" alt="Google Play"></a><a href="#"><img src="assets/images/app-store.png" alt="App Store"></a></div>
+          <div class="store-row footer-store"><a href="https://play.google.com/store/apps/details?gl=ng&amp;hl=en&amp;id=ng.com.fairmoney.fairmoney" target="_blank" rel="noopener"><img src="assets/images/google-play.png" alt="Google Play"></a><a href="https://apps.apple.com/gb/app/fairmoney-loan-app-in-nigeria/id6456485223" target="_blank" rel="noopener"><img src="assets/images/app-store.png" alt="App Store"></a></div>
         </div>
-        <div class="footer-col"><h3>Link</h3><a href="#">Home</a><a href="#">FairMoney Business</a><a href="#">Asset Finance</a><a href="#">Our Company</a><a href="#">Contact Us</a><a href="#">FAQs</a></div>
-        <div class="footer-col"><h3>Products</h3><a href="#">Banking</a><a href="#">Personal Loan</a><a href="#">Business Loan</a><a href="#">Savings</a><a href="#">FlexiCredit</a></div>
-        <div class="footer-col"><h3>Legal &amp; Compliance</h3><a href="#">Terms and Conditions</a><a href="#">Privacy Policy</a><a href="#">Cookie Policy</a><a href="#">Whistleblower Policy</a><a href="#">FlexiCredit Terms and Conditions</a></div>
+        <div class="footer-col"><h3>Link</h3><a href="index.html">Home</a><a href="business.html">FairMoney Business</a><a href="#">Business contact</a><a href="#">Business FAQs</a><a href="asset-finance.html">Asset Finance</a><a href="#">Our Company</a><a href="#">Blog and guides</a><a href="#">Contact Us</a><a href="#">FAQs</a></div>
+        <div class="footer-col"><h3>Products</h3><a href="banking.html">Banking</a><a href="#">Personal Loan</a><a href="#">Business Loan</a><a href="#">Business Savings</a><a href="#">Business POS</a><a href="savings.html">Savings</a><a href="#">FlexiCredit</a></div>
+        <div class="footer-col"><h3>Legal &amp; Compliance</h3><a href="#">Terms and Conditions</a><a href="#">Privacy Policy</a><a href="#">Cookie Policy</a><a href="#">Whistleblower Policy</a><a href="#">FlexiCredit Terms and Conditions</a><a href="#">Business Terms and Conditions</a><a href="#">Privacy Policy</a><a href="#">Whistleblower Policy</a></div>
       </div>
       <div class="copyright">All rights reserved. © 2026 FairMoney</div>
     </div>
   </footer>
-  <script src="js/script.js"></script>
+  <aside class="scroll-download-bar" aria-label="Download FairMoney" aria-hidden="true">
+    <div class="scroll-download-content">
+      <div><strong>Ready to take control of your finances?</strong><span>Join over 20 million Nigerians banking with FairMoney</span></div>
+      <a href="download.html">Download the App</a>
+      <a href="banking.html">Start without downloading</a>
+      <button type="button" aria-label="Dismiss download prompt">&times;</button>
+    </div>
+  </aside>
+  <script src="js/mobile-menu.js"></script>
+  <script src="js/scroll-download.js"></script>
 </body>
 </html>
